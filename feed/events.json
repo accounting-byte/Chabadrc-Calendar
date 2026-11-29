@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "dcb980918d23bcb5",
-  "updatedAt": "2026-11-25T23:46:56.922Z",
-  "count": 161,
+  "version": "c33f9d3e0cdb585e",
+  "updatedAt": "2026-11-29T03:42:10.466Z",
+  "count": 160,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783522663275_12gba",
-      "title": "Women's Torah Class",
-      "start": "2026-09-29T23:30:00.000Z",
-      "end": "2026-09-30T02:30:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t2",
-        "name": "Classes and Lectures",
-        "color": "#2d5a3d"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Emanuella Boroda",
-      "description": "",
-      "recurringGroupId": "grp_1783522663274",
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1783369563429_514jv",
       "title": "Chassidus",
