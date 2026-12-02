@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "f384dd6d3b15e5aa",
-  "updatedAt": "2026-11-30T02:20:08.541Z",
-  "count": 160,
+  "version": "b9e1b9827b30dee6",
+  "updatedAt": "2026-12-02T14:32:43.055Z",
+  "count": 164,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -1515,6 +1515,54 @@
       "color": "#1a5a7a"
     },
     {
+      "id": "e_1783617044011_br9xd",
+      "title": "Solomon Program",
+      "start": "2026-11-30T23:00:00.000Z",
+      "end": "2026-12-01T02:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t2",
+        "name": "Classes and Lectures",
+        "color": "#2d5a3d"
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "Sanctuary",
+          "floor": "Floor 2"
+        }
+      ],
+      "organizer": "Chani Kaller",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1e3a6b"
+    },
+    {
+      "id": "e_1788976288427_k50qo",
+      "title": "Pre-Chanukah Woman’s Event",
+      "start": "2026-12-02T16:00:00.000Z",
+      "end": "2026-12-03T05:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t12",
+        "name": "Womens Programs",
+        "color": "#7a2a5a"
+      },
+      "rooms": [
+        {
+          "id": "r10",
+          "name": "Whole Ballroom",
+          "floor": "Floor 4"
+        }
+      ],
+      "organizer": "Emanuella Boroda",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#5a3a8a"
+    },
+    {
       "id": "e_1783369563429_ydtdw",
       "title": "Chassidus",
       "start": "2026-12-03T01:15:00.000Z",
@@ -1635,6 +1683,30 @@
       "color": "#8a2a2a"
     },
     {
+      "id": "e_1791823826931_lhtpu",
+      "title": "Russian Quiz Game",
+      "start": "2026-12-13T22:00:00.000Z",
+      "end": "2026-12-14T04:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t8",
+        "name": "JCC",
+        "color": "#1a4a7a"
+      },
+      "rooms": [
+        {
+          "id": "r4",
+          "name": "Kiddush Room",
+          "floor": "Floor 2"
+        }
+      ],
+      "organizer": "Julia Memruk",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#7a3a6b"
+    },
+    {
       "id": "e_1794850212272_rb085",
       "title": "Seniors Workshops",
       "start": "2026-12-14T14:00:00.000Z",
@@ -1715,6 +1787,30 @@
       "description": "",
       "recurringGroupId": "grp_1783369563427",
       "color": "#8a2a2a"
+    },
+    {
+      "id": "e_1796139926979_a2lhd",
+      "title": "CYP Art Shabbat",
+      "start": "2026-12-18T22:30:00.000Z",
+      "end": "2026-12-19T04:30:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t5",
+        "name": "CYP",
+        "color": "#3a5a7a"
+      },
+      "rooms": [
+        {
+          "id": "r10",
+          "name": "Whole Ballroom",
+          "floor": "Floor 4"
+        }
+      ],
+      "organizer": "Eitan Shilov",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#5a3a8a"
     },
     {
       "id": "e_1795371420769_yu8ik",
