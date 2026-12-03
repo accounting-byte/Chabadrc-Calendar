@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "b9e1b9827b30dee6",
-  "updatedAt": "2026-12-02T14:32:43.055Z",
-  "count": 164,
+  "version": "cefeb641a8b8443b",
+  "updatedAt": "2026-12-03T16:51:51.473Z",
+  "count": 165,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -4270,6 +4270,40 @@
       "description": "Drinks cups, forks, water, and hot water tea",
       "recurringGroupId": "grp_1795403085748",
       "color": "#7a3a6b"
+    },
+    {
+      "id": "e_1793849522372_4jjzz",
+      "title": "Bi-Annual Gala",
+      "start": "2028-01-07T05:00:00.000Z",
+      "end": "2028-01-10T05:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t6",
+        "name": "Fundraising Dinner",
+        "color": "#8a6a1a"
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "Sanctuary",
+          "floor": "Floor 2"
+        },
+        {
+          "id": "r10",
+          "name": "Whole Ballroom",
+          "floor": "Floor 4"
+        },
+        {
+          "id": "r11",
+          "name": "Rooftop",
+          "floor": "Floor 6"
+        }
+      ],
+      "organizer": "Abby Arama",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1e3a6b"
     }
   ]
 }
