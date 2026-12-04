@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "cefeb641a8b8443b",
-  "updatedAt": "2026-12-03T16:51:51.473Z",
-  "count": 165,
+  "version": "fbc557b5a9da8b38",
+  "updatedAt": "2026-12-04T17:54:19.683Z",
+  "count": 166,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -1917,6 +1917,30 @@
       "description": "",
       "recurringGroupId": "grp_1783522663274",
       "color": "#7a3a6b"
+    },
+    {
+      "id": "e_1796397926354_zqm1t",
+      "title": "Elisheva Concert",
+      "start": "2026-12-23T00:30:00.000Z",
+      "end": "2026-12-23T02:30:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t16",
+        "name": "Community Event",
+        "color": "#1a6a5a"
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "Sanctuary",
+          "floor": "Floor 2"
+        }
+      ],
+      "organizer": "Abby Arama",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1e3a6b"
     },
     {
       "id": "e_1794237482736_h7s63",
