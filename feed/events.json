@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "c8f1f02af1a0ae3f",
-  "updatedAt": "2026-12-07T02:29:12.545Z",
-  "count": 164,
+  "version": "589b638bccdb0553",
+  "updatedAt": "2026-12-11T03:59:47.984Z",
+  "count": 163,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,45 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1782833676667_f6cze",
-      "title": "Hebrew School 10/11",
-      "start": "2026-10-11T13:00:00.000Z",
-      "end": "2026-10-11T16:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t7",
-        "name": "Hebrew School",
-        "color": "#2a6a4a"
-      },
-      "rooms": [
-        {
-          "id": "r12",
-          "name": "Library",
-          "floor": "Floor 5"
-        },
-        {
-          "id": "r13",
-          "name": "5th Fl Lobby",
-          "floor": "5th Floor"
-        },
-        {
-          "id": "r2",
-          "name": "SOFL Space",
-          "floor": "Floor 5"
-        },
-        {
-          "id": "r7",
-          "name": "Glass Room",
-          "floor": "Floor 5"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a6a1a"
-    },
     {
       "id": "e_1783616850765_oom7j",
       "title": "Solomon Program",
