@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "589b638bccdb0553",
-  "updatedAt": "2026-12-11T03:59:47.984Z",
-  "count": 163,
+  "version": "1fe0f4d8ba5a7662",
+  "updatedAt": "2026-12-12T10:44:01.831Z",
+  "count": 161,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,59 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783616850765_oom7j",
-      "title": "Solomon Program",
-      "start": "2026-10-12T22:00:00.000Z",
-      "end": "2026-10-13T01:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t2",
-        "name": "Classes and Lectures",
-        "color": "#2d5a3d"
-      },
-      "rooms": [
-        {
-          "id": "r1",
-          "name": "Sanctuary",
-          "floor": "Floor 2"
-        },
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Chani Kaller",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#1e3a6b"
-    },
-    {
-      "id": "e_1791762804983_wpk1t",
-      "title": "Mendy class",
-      "start": "2026-10-13T00:00:00.000Z",
-      "end": "2026-10-13T02:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t2",
-        "name": "Classes and Lectures",
-        "color": "#2d5a3d"
-      },
-      "rooms": [
-        {
-          "id": "r6",
-          "name": "Waterfront Ballroom",
-          "floor": "Floor 4"
-        }
-      ],
-      "organizer": "Menachem",
-      "description": "",
-      "recurringGroupId": "grp_1791762804983",
-      "color": "#1a5a7a"
-    },
     {
       "id": "e_1783013117843_u44al",
       "title": "BMC Neshama",
