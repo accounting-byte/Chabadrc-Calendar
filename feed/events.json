@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "1fe0f4d8ba5a7662",
-  "updatedAt": "2026-12-12T10:44:01.831Z",
-  "count": 161,
+  "version": "37895018a4a7e04a",
+  "updatedAt": "2026-12-13T02:21:43.402Z",
+  "count": 160,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783013117843_u44al",
-      "title": "BMC Neshama",
-      "start": "2026-10-13T22:00:00.000Z",
-      "end": "2026-10-14T00:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t1",
-        "name": "Bar / Bat Mitzvah Club",
-        "color": "#1e3a6b"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1783369563429_lnjfz",
       "title": "Chassidus",
