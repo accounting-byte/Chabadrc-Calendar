@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "853a00db08d103f5",
-  "updatedAt": "2026-12-15T02:41:47.485Z",
-  "count": 150,
+  "version": "f3c97776546a160b",
+  "updatedAt": "2026-12-15T22:10:08.992Z",
+  "count": 151,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -2741,6 +2741,30 @@
       "description": "",
       "recurringGroupId": "grp_1783522663274",
       "color": "#7a3a6b"
+    },
+    {
+      "id": "e_1791392625922_43mfi",
+      "title": "Seniors Lunch",
+      "start": "2027-05-05T15:00:00.000Z",
+      "end": "2027-05-05T17:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t10",
+        "name": "Seniors Program",
+        "color": "#6a3a2a"
+      },
+      "rooms": [
+        {
+          "id": "r6",
+          "name": "Waterfront Ballroom",
+          "floor": "Floor 4"
+        }
+      ],
+      "organizer": "Chanale Altein",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1a5a7a"
     },
     {
       "id": "e_1793713808886_s13f1",
