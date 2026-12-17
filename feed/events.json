@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "f3c97776546a160b",
-  "updatedAt": "2026-12-15T22:10:08.992Z",
-  "count": 151,
+  "version": "3144401d6eaa5c2d",
+  "updatedAt": "2026-12-17T19:10:39.445Z",
+  "count": 150,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1782840505191_ycc98",
-      "title": "Cteen Jr Sushi",
-      "start": "2026-10-18T14:00:00.000Z",
-      "end": "2026-10-18T16:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t4",
-        "name": "Cteen Jr.",
-        "color": "#5a2a6b"
-      },
-      "rooms": [
-        {
-          "id": "r_1774223782080",
-          "name": "Kitchen",
-          "floor": "4th Floor"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "I need the side of the ballroom near the kitchen",
-      "recurringGroupId": null,
-      "color": "#3b6abf"
-    },
     {
       "id": "e_1785097407534_8g7v4",
       "title": "Wellness Morning Moms",
