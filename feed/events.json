@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "3144401d6eaa5c2d",
-  "updatedAt": "2026-12-17T19:10:39.445Z",
-  "count": 150,
+  "version": "53c16b57700ba14e",
+  "updatedAt": "2026-12-18T19:07:18.381Z",
+  "count": 149,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1785097407534_8g7v4",
-      "title": "Wellness Morning Moms",
-      "start": "2026-10-19T10:00:00.000Z",
-      "end": "2026-10-19T16:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t13",
-        "name": "Gan",
-        "color": "#2a7a3a"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Chani Kaller",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1783616898128_x3kuq",
       "title": "Solomon Program",
