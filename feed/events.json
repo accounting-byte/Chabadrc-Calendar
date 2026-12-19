@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "53c16b57700ba14e",
-  "updatedAt": "2026-12-18T19:07:18.381Z",
-  "count": 149,
+  "version": "d96330e4d4d2c049",
+  "updatedAt": "2026-12-19T01:41:50.886Z",
+  "count": 148,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783616898128_x3kuq",
-      "title": "Solomon Program",
-      "start": "2026-10-19T22:00:00.000Z",
-      "end": "2026-10-20T01:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t2",
-        "name": "Classes and Lectures",
-        "color": "#2d5a3d"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Chani Kaller",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1791762804984_xq724",
       "title": "Mendy class",
