@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "40f2756772e703e3",
-  "updatedAt": "2026-12-20T07:29:30.750Z",
-  "count": 146,
+  "version": "c3b6f0ac7ef8bb39",
+  "updatedAt": "2026-12-20T17:55:59.493Z",
+  "count": 145,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1790283991663_vidrn",
-      "title": "Seniors Lunch",
-      "start": "2026-10-21T15:00:00.000Z",
-      "end": "2026-10-21T17:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t10",
-        "name": "Seniors Program",
-        "color": "#6a3a2a"
-      },
-      "rooms": [
-        {
-          "id": "r6",
-          "name": "Waterfront Ballroom",
-          "floor": "Floor 4"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#1a5a7a"
-    },
     {
       "id": "e_1783369563429_sxwsh",
       "title": "Chassidus",
