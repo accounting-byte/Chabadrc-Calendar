@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "5649cde5ff878562",
-  "updatedAt": "2026-12-21T05:39:18.787Z",
-  "count": 144,
+  "version": "daccf414f36ca125",
+  "updatedAt": "2026-12-22T02:57:16.993Z",
+  "count": 143,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1791905820958_fs1xs",
-      "title": "Cyp Academy",
-      "start": "2026-10-23T00:00:00.000Z",
-      "end": "2026-10-23T01:30:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t5",
-        "name": "CYP",
-        "color": "#3a5a7a"
-      },
-      "rooms": [
-        {
-          "id": "r5",
-          "name": "2nd Fl Lobby",
-          "floor": "2nd Floor"
-        }
-      ],
-      "organizer": "Eitan Shilov",
-      "description": "",
-      "recurringGroupId": "grp_1791905820958",
-      "color": "#6b4a1a"
-    },
     {
       "id": "e_1791480274602_rt6tg",
       "title": "Cyp shabbat dinner",
