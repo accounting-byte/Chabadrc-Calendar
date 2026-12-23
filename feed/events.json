@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "daccf414f36ca125",
-  "updatedAt": "2026-12-22T02:57:16.993Z",
-  "count": 143,
+  "version": "621370da637c9ebe",
+  "updatedAt": "2026-12-23T08:56:40.143Z",
+  "count": 142,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1791480274602_rt6tg",
-      "title": "Cyp shabbat dinner",
-      "start": "2026-10-23T22:00:00.000Z",
-      "end": "2026-10-24T03:30:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t5",
-        "name": "CYP",
-        "color": "#3a5a7a"
-      },
-      "rooms": [
-        {
-          "id": "r10",
-          "name": "Whole Ballroom",
-          "floor": "Floor 4"
-        }
-      ],
-      "organizer": "Eitan Shilov",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#5a3a8a"
-    },
     {
       "id": "e_1782833784161_bsli7",
       "title": "Hebrew School 10/25",
