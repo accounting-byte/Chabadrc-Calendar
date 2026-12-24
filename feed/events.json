@@ -2,8 +2,8 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "621370da637c9ebe",
-  "updatedAt": "2026-12-23T08:56:40.143Z",
+  "version": "76696341c97bf7c4",
+  "updatedAt": "2026-12-24T20:45:14.212Z",
   "count": 142,
   "rooms": [
     {
@@ -205,45 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1782833784161_bsli7",
-      "title": "Hebrew School 10/25",
-      "start": "2026-10-25T13:00:00.000Z",
-      "end": "2026-10-25T16:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t7",
-        "name": "Hebrew School",
-        "color": "#2a6a4a"
-      },
-      "rooms": [
-        {
-          "id": "r12",
-          "name": "Library",
-          "floor": "Floor 5"
-        },
-        {
-          "id": "r13",
-          "name": "5th Fl Lobby",
-          "floor": "5th Floor"
-        },
-        {
-          "id": "r2",
-          "name": "SOFL Space",
-          "floor": "Floor 5"
-        },
-        {
-          "id": "r7",
-          "name": "Glass Room",
-          "floor": "Floor 5"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a6a1a"
-    },
     {
       "id": "e_1782835356618_8quul",
       "title": "Grinberg Play",
@@ -1589,6 +1550,30 @@
       "description": "",
       "recurringGroupId": "grp_1783369563427",
       "color": "#8a2a2a"
+    },
+    {
+      "id": "e_1798138442260_6ppre",
+      "title": "Rooted & Restored Woman’s Circle",
+      "start": "2027-01-20T00:00:00.000Z",
+      "end": "2027-01-20T02:30:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t12",
+        "name": "Womens Programs",
+        "color": "#7a2a5a"
+      },
+      "rooms": [
+        {
+          "id": "r11",
+          "name": "Rooftop",
+          "floor": "Floor 6"
+        }
+      ],
+      "organizer": "Emanuella Boroda",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#2a6a2a"
     },
     {
       "id": "e_1783369563430_vxdai",
