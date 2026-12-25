@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "76696341c97bf7c4",
-  "updatedAt": "2026-12-24T20:45:14.212Z",
-  "count": 142,
+  "version": "5a0850177f7cc096",
+  "updatedAt": "2026-12-25T07:14:04.320Z",
+  "count": 141,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1782835356618_8quul",
-      "title": "Grinberg Play",
-      "start": "2026-10-25T21:00:00.000Z",
-      "end": "2026-10-26T03:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t8",
-        "name": "JCC",
-        "color": "#1a4a7a"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Natasha Grinberg",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1783013180448_yygd6",
       "title": "BMC Name",
