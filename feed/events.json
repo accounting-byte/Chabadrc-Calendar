@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "e44dc84768d56fcc",
-  "updatedAt": "2026-12-27T01:29:29.551Z",
-  "count": 140,
+  "version": "8a53c62858f4e89c",
+  "updatedAt": "2026-12-27T07:38:28.729Z",
+  "count": 139,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1792688505270_xj2fs",
-      "title": "Fashion Sara Eidelman",
-      "start": "2026-10-27T23:00:00.000Z",
-      "end": "2026-10-28T03:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t12",
-        "name": "Womens Programs",
-        "color": "#7a2a5a"
-      },
-      "rooms": [
-        {
-          "id": "r5",
-          "name": "2nd Fl Lobby",
-          "floor": "2nd Floor"
-        }
-      ],
-      "organizer": "Sonya Shilov",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#6b4a1a"
-    },
     {
       "id": "e_1783369563429_xhhot",
       "title": "Chassidus",
