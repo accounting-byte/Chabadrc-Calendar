@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "5a0850177f7cc096",
-  "updatedAt": "2026-12-25T07:14:04.320Z",
-  "count": 141,
+  "version": "e44dc84768d56fcc",
+  "updatedAt": "2026-12-27T01:29:29.551Z",
+  "count": 140,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783013180448_yygd6",
-      "title": "BMC Name",
-      "start": "2026-10-27T22:00:00.000Z",
-      "end": "2026-10-28T00:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t1",
-        "name": "Bar / Bat Mitzvah Club",
-        "color": "#1e3a6b"
-      },
-      "rooms": [
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Chanale Altein",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#7a3a6b"
-    },
     {
       "id": "e_1792688505270_xj2fs",
       "title": "Fashion Sara Eidelman",
