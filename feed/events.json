@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "8dc105c9e1dc8fe8",
-  "updatedAt": "2026-12-28T02:49:36.062Z",
-  "count": 138,
+  "version": "0075af763af25c84",
+  "updatedAt": "2026-12-28T21:09:00.496Z",
+  "count": 140,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -1406,6 +1406,54 @@
       "description": "",
       "recurringGroupId": "grp_1783369563427",
       "color": "#8a2a2a"
+    },
+    {
+      "id": "e_1782841009811_u1hwt",
+      "title": "Cteen JR Carnival",
+      "start": "2027-01-10T15:00:00.000Z",
+      "end": "2027-01-10T17:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t4",
+        "name": "Cteen Jr.",
+        "color": "#5a2a6b"
+      },
+      "rooms": [
+        {
+          "id": "r6",
+          "name": "Waterfront Ballroom",
+          "floor": "Floor 4"
+        }
+      ],
+      "organizer": "Chanale Altein",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1a5a7a"
+    },
+    {
+      "id": "e_1791392271030_ym4tv",
+      "title": "Seniors Lunch",
+      "start": "2027-01-12T16:00:00.000Z",
+      "end": "2027-01-13T18:00:00.000Z",
+      "status": "confirmed",
+      "visibility": "public",
+      "type": {
+        "id": "t10",
+        "name": "Seniors Program",
+        "color": "#6a3a2a"
+      },
+      "rooms": [
+        {
+          "id": "r6",
+          "name": "Waterfront Ballroom",
+          "floor": "Floor 4"
+        }
+      ],
+      "organizer": "Chanale Altein",
+      "description": "",
+      "recurringGroupId": null,
+      "color": "#1a5a7a"
     },
     {
       "id": "e_1783522663278_454td",
