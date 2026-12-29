@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "0075af763af25c84",
-  "updatedAt": "2026-12-28T21:09:00.496Z",
-  "count": 140,
+  "version": "daa62a8523fe0502",
+  "updatedAt": "2026-12-29T03:40:18.618Z",
+  "count": 139,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,30 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1791905820960_btk9e",
-      "title": "Cyp Academy",
-      "start": "2026-10-30T00:00:00.000Z",
-      "end": "2026-10-30T01:30:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t5",
-        "name": "CYP",
-        "color": "#3a5a7a"
-      },
-      "rooms": [
-        {
-          "id": "r5",
-          "name": "2nd Fl Lobby",
-          "floor": "2nd Floor"
-        }
-      ],
-      "organizer": "Eitan Shilov",
-      "description": "",
-      "recurringGroupId": "grp_1791905820958",
-      "color": "#6b4a1a"
-    },
     {
       "id": "e_1783615768638_i9rmb",
       "title": "Gan Shabbat Dinner",
