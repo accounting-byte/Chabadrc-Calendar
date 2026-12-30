@@ -2,9 +2,9 @@
   "schema": 1,
   "calendar": "Chabad Russian Center",
   "timezone": "America/New_York",
-  "version": "daa62a8523fe0502",
-  "updatedAt": "2026-12-29T03:40:18.618Z",
-  "count": 139,
+  "version": "bcb686b1ac2d9572",
+  "updatedAt": "2026-12-30T07:16:05.921Z",
+  "count": 138,
   "rooms": [
     {
       "id": "r_1774223782080",
@@ -205,35 +205,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e_1783615768638_i9rmb",
-      "title": "Gan Shabbat Dinner",
-      "start": "2026-10-30T04:00:00.000Z",
-      "end": "2026-10-31T04:00:00.000Z",
-      "status": "confirmed",
-      "visibility": "public",
-      "type": {
-        "id": "t13",
-        "name": "Gan",
-        "color": "#2a7a3a"
-      },
-      "rooms": [
-        {
-          "id": "r1",
-          "name": "Sanctuary",
-          "floor": "Floor 2"
-        },
-        {
-          "id": "r4",
-          "name": "Kiddush Room",
-          "floor": "Floor 2"
-        }
-      ],
-      "organizer": "Eliana Reines",
-      "description": "",
-      "recurringGroupId": null,
-      "color": "#1e3a6b"
-    },
     {
       "id": "e_1782833817368_pgzvh",
       "title": "Hebrew School 11/01",
